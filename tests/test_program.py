@@ -195,6 +195,9 @@ class Page(WithFolder):
         self.assertIn(b"&lt;b&gt;x", data)
         self.assertIn(b'&amp;id=abc-300">src="made:x"</section>', data)
         self.assertNotIn("script-src", head["Content-Security-Policy"])
+        self.assertEqual(data.count(b"url(data:font/ttf;base64,"), 6)  # the browser prints without waiting for fonts in other files
+        self.assertNotIn(b"/fonts/", data)
+        self.assertNotIn(b"stylesheet", data)
         self.assertEqual(self.ask("GET", f"/made?k={self.server.key}&job={address}&id=abc-300")[1], b"\xff\xd8x")
 
 

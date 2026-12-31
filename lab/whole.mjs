@@ -1,6 +1,6 @@
 // The whole way in a real browser, from the vault to the finished PDF, on copies of the made-up year.
 //   BOOK_BROWSER=/path/to/chrome PLAYWRIGHT=/folder/with/node_modules/ node lab/whole.mjs PART [FOLDER]
-// PART is one of: me, others, sizes, faults, many, vault. FOLDER keeps what was made. A PDF is looked at again by lab/check_pdf.py (needs pypdf).
+// PART is one of: me, others, sizes, faults, many, first, vault. FOLDER keeps what was made. A PDF is looked at again by lab/check_pdf.py (needs pypdf).
 // The part "vault" makes one book from a vault that is given after FOLDER. The vault test lab runs it, see lab/lab.sh.
 import { createRequire } from "module";
 import { execFileSync, spawn } from "child_process";
@@ -308,6 +308,37 @@ const PARTS = {
     check("the vault is as it was", !execFileSync("diff", ["-rq", "--exclude=odd.md", "--exclude=twice.md", vault, path.join(HERE, "examples", "Made-up vault")], { encoding: "utf8" }));
   },
 
+  // The five minutes of the README, word for word, with the file that is started in Thonny.
+  async first() {
+    const own = path.join(top, "book-of-your-year"), window1 = path.join(top, "browser.sh"), opened = path.join(top, "opened.txt");
+    fs.cpSync(HERE, own, { recursive: true, filter: f => !/^(\.git|dist|My books|settings\.json|__pycache__|\.ruff_cache)$/.test(path.basename(f)) });
+    // stands in for Edge: writes down the page that it should show, and makes the PDF like the real one
+    fs.writeFileSync(window1, `#!/bin/sh\ncase "$*" in *--headless*) exec "${process.env.BOOK_BROWSER}" "$@";; *) echo "$*" > "${opened}";; esac\n`, { mode: 0o755 });
+    program = spawn(PYTHON, [path.join(own, "book_of_your_year.py")], { cwd: top, env: { ...process.env, BOOK_BROWSER: window1 } });
+    program.stderr.on("data", d => { check("nothing on the error output", false, String(d)); });
+    for (let i = 0; i < 100 && !(fs.existsSync(opened) && fs.readFileSync(opened, "utf8").includes("http")); i++) await sleep(100);
+    browser = await chromium.launch({ executablePath: process.env.BOOK_BROWSER, args: (process.env.BOOK_BROWSER_MORE || "").split(" ").filter(Boolean) });
+    page = await window_(fs.readFileSync(opened, "utf8").trim());
+    await page.click("text=Open the example");
+    await page.click("label >> text=31 photos"); await page.click("text=Only me"); await page.click("text=Tiếng Việt"); await page.click("text=Start this book");
+    await go("Photos"); await page.click("text=Tick all of January"); await page.click("button >> text=Nobody else is in these");
+    await go("Events"); await page.click("text=Suggest for the whole year"); await closeDialog();
+    await go("Look at every page"); await page.waitForSelector("#approve");
+    const pages = await say(() => window.book.pages.length);
+    for (let i = 0; i < pages; i++) await page.keyboard.press("a");
+    check(`${pages} pages approved with the key A`, (await side()).includes("Every page is decided"), await side());
+    const said = await makePdf();
+    check("the PDF is ready", said.includes("The PDF is ready") && !said.includes("not as it should be"), said);
+    console.log("     " + said.split("\n")[0]);
+    check("everything lies in the folder of the program", fs.readdirSync(path.join(own, "My books")).sort().join() === "Book 2026 for me, print 1, what was left out.txt,Book 2026 for me, print 1.pdf,Book 2026 for me.json,Book 2026 for me.json.before", fs.readdirSync(path.join(own, "My books")));
+    await say(() => { for (const c of Object.values(window.book.book.photos)) c.on = false; window.book.pages = null; });
+    await approveAll();
+    const none = await say(() => window.book.pages.every(p => !p.shots.length)), plain = await makePdf();
+    check("a book without any photo has its fonts too", none && plain.includes("all fonts inside"), [none, plain]);
+    await page.click("#stop"); await page.waitForSelector("text=You can close this page");
+    for (let i = 0; i < 50 && program.exitCode === null; i++) await sleep(100);
+    check("Stop ends the program", program.exitCode === 0, program.exitCode);
+  },
   // One whole book from a vault that is given.
   async vault() {
     await begin();

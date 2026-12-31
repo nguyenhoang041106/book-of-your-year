@@ -1,7 +1,9 @@
 """Serves the page to this computer only. Another website cannot read anything: it lacks the key that is made anew at every start."""
+import base64
 import html
 import json
 import os
+import re
 import secrets
 import sys
 import traceback
@@ -13,7 +15,7 @@ from . import VERSION, Problem
 HERE = os.path.dirname(os.path.abspath(__file__))
 KINDS = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".ttf": "font/ttf", ".svg": "image/svg+xml"}
 POLICY = "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
-PRINT = "default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+PRINT = "default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self'; base-uri 'none'; form-action 'none'"
 MOST = 200 * 1024 * 1024
 
 
@@ -130,11 +132,21 @@ class Handler(BaseHTTPRequestHandler):
         return f"http://{self.server.host}/print?k={self.server.key}&job={job['key'] if job else ''}"
 
 
+def style():
+    """The style of the pages with the fonts inside. The browser prints as soon as the page is loaded and does not wait for fonts in files of their own."""
+    with open(os.path.join(HERE, "web", "book.css"), encoding="utf-8") as f:
+        text = f.read()
+
+    def font(m):
+        with open(os.path.join(HERE, "fonts", m[1]), "rb") as f:
+            return f"url(data:font/ttf;base64,{base64.b64encode(f.read()).decode()})"
+    return re.sub(r"url\(/fonts/([\w-]+\.ttf)\)", font, text)
+
+
 def printed(job, key):
     """The approved pages as one document. A picture is named in the page by its id and comes from the small copies made for print."""
     from .desk import MADE, paper
     w, h = (round(x / 25.4 * 72) for x in paper(job["book"]))  # the paper of a PDF is measured in whole points
     pages = MADE.sub(lambda m: f'{m[1]}/made?k={key}&amp;job={job["key"]}&amp;id={m[2]}"', "".join(job["pages"]))
     return (f'<!doctype html><html lang="{job["book"]["language"]}"><meta charset="utf-8"><title>{html.escape(job["title"])}</title>'
-            '<link rel="stylesheet" href="/web/book.css">'
-            f"<style>@page{{size:{w}pt {h}pt;margin:0}}.print .page{{width:{w}pt;height:{h}pt}}</style><body class=\"print\">{pages}")
+            f"<style>{style()}\n@page{{size:{w}pt {h}pt;margin:0}}.print .page{{width:{w}pt;height:{h}pt}}</style><body class=\"print\">{pages}")
