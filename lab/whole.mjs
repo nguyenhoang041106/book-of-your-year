@@ -34,6 +34,10 @@ async function window_(address) {
   p.on("console", m => { if (m.type() === "error" && !/status of (400|404)|ERR_CONNECTION_REFUSED/.test(m.text())) check("nothing wrong in the browser", false, m.text()); });
   p.on("pageerror", e => check("nothing wrong in the browser", false, e.stack));
   p.on("request", r => { if (!r.url().startsWith("http://127.0.0.1") && !r.url().startsWith("blob:") && !r.url().startsWith("data:")) check("nothing from the internet", false, r.url()); });
+  await p.addInitScript(() => {  // a slip in the program shows as one of these words on a screen
+    const see = n => { if (n.nodeType === 3 && /^\s*(false|true|undefined|null|NaN|\[object .*)\s*$/.test(n.data)) console.error("a stray word on the screen: " + n.data + " in " + n.parentNode?.textContent.slice(0, 80)); n.childNodes.forEach(see); };
+    new MutationObserver(all => all.forEach(m => m.addedNodes.forEach(see))).observe(document, { childList: true, subtree: true });
+  });
   await p.goto(address);
   await p.waitForSelector("#vault");
   return p;
@@ -249,6 +253,8 @@ const PARTS = {
   async faults() {
     const address = await begin({ prepare() {
       fs.writeFileSync(path.join(vault, "wiki", "projects", "odd.md"), "---\ntags: [project]\ncreated: 2026-02-02\n---\n# <img src=x onerror=alert(1)> & \"quotes\"\n\nA line with <script>alert(1)</script> and a [link](https://example.com/x) in it, long enough.\n\n- 2026-02-03: " + "unbroken".repeat(60) + "\n");
+      const shot = path.basename(execFileSync("find", [path.join(vault, "Life archive"), "-name", "*.jpg"], { encoding: "utf8" }).trim().split("\n").sort()[0]);
+      fs.writeFileSync(path.join(vault, "Life archive", "Private", "twice.md"), `---\ntags: [life-archive]\nkind: photos\n---\n# Photos 2026-02\n\n## 2026-02-20\n\n` + `- 10:00 [[${shot}]]\n  ![[${shot}|240]]\n`.repeat(2));
     } });
     await enter(page, "me", "en");
     await answerAll();
@@ -262,6 +268,7 @@ const PARTS = {
     await go("Projects"); await page.click('main >> text=onerror');
     await page.waitForTimeout(200);
     await go("Look at every page");
+    check("the same photo twice in a list is two photos", await say(() => window.book.data.photos.filter(p => p.id.endsWith("-2")).length) === 1);
     const odd = await say(() => { const p = window.book.pages.find(p => p.label.includes("onerror")); return { text: p?.el.innerText, img: p?.el.querySelectorAll("img, script").length }; });
     check("signs of HTML in a note stay plain words", odd.img === 0 && odd.text.includes("<script>alert(1)</script>"), odd);
     check("a word without an end is broken, not cut", !(await drawn()).length, await drawn());
@@ -298,7 +305,7 @@ const PARTS = {
     check("and they are all there with their pictures", byHand.pages % 4 === 0 && byHand.pages > 20 && byHand.pictures === byHand.all && byHand.all > 20, byHand);
     fs.writeFileSync(path.join(top, "by hand.pdf"), await hand.pdf({ preferCSSPageSize: true, printBackground: true }));
     check("the same paper comes out by hand", fs.statSync(path.join(top, "by hand.pdf")).size > 1e6);
-    check("the vault is as it was", !execFileSync("diff", ["-rq", "--exclude=odd.md", vault, path.join(HERE, "examples", "Made-up vault")], { encoding: "utf8" }));
+    check("the vault is as it was", !execFileSync("diff", ["-rq", "--exclude=odd.md", "--exclude=twice.md", vault, path.join(HERE, "examples", "Made-up vault")], { encoding: "utf8" }));
   },
 
   // One whole book from a vault that is given.

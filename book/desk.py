@@ -12,7 +12,7 @@ from .archive import Archive, find, key
 from .shelf import Shelf
 
 ALLOWED = re.compile(r"[A-Za-z0-9-]{1,40}")
-AUDIENCE = {"me": "only me", "family": "family and friends", "anyone": "anyone"}
+MADE = re.compile(r'(<img [^>]*?src=")made:([A-Za-z0-9-]+)"')
 
 
 class Desk:
@@ -147,6 +147,10 @@ class Desk:
         job = self.job
         if not job:
             raise Problem("Start with the button Make the PDF.")
+        for page in job["pages"]:
+            wanted = [m[2] for m in MADE.finditer(page)]
+            if len(wanted) != page.count("<img ") or not job["pictures"].keys() >= set(wanted):
+                raise Problem("A picture is missing on one of the pages, so no PDF was made. Load the page again and press Make the PDF once more.")
         n = 1
         while any(os.path.exists(os.path.join(self.books, f"{job['name']}, print {n}{end}")) for end in (".pdf", ", what was left out.txt")):
             n += 1

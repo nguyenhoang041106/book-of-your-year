@@ -132,9 +132,9 @@ class Handler(BaseHTTPRequestHandler):
 
 def printed(job, key):
     """The approved pages as one document. A picture is named in the page by its id and comes from the small copies made for print."""
-    from .desk import paper
+    from .desk import MADE, paper
     w, h = (round(x / 25.4 * 72) for x in paper(job["book"]))  # the paper of a PDF is measured in whole points
-    pages = "".join(job["pages"]).replace('src="made:', f'src="/made?k={key}&amp;job={job["key"]}&amp;id=')
+    pages = MADE.sub(lambda m: f'{m[1]}/made?k={key}&amp;job={job["key"]}&amp;id={m[2]}"', "".join(job["pages"]))
     return (f'<!doctype html><html lang="{job["book"]["language"]}"><meta charset="utf-8"><title>{html.escape(job["title"])}</title>'
             '<link rel="stylesheet" href="/web/book.css">'
             f"<style>@page{{size:{w}pt {h}pt;margin:0}}.print .page{{width:{w}pt;height:{h}pt}}</style><body class=\"print\">{pages}")

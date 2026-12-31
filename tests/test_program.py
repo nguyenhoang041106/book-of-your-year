@@ -99,6 +99,11 @@ class Work(WithFolder):
                 desk.add(name, data)
         with self.assertRaises(Problem):
             desk.show(__file__)
+        for page in ('<img class="" src="made:a-1">', '<img class="" src="made:a-2">', '<img class="">'):
+            desk.begin(book, [page], "x")
+            desk.add("a-2", b"\xff\xd8")
+            with mock.patch.object(pdf, "make", side_effect=Problem("made")), self.assertRaisesRegex(Problem, "made" if "a-2" in page else "picture is missing"):
+                desk.print("http://x", "")
 
     def test_what_is_wrong(self):
         job = {"pages": ["", ""], "book": {"size": "A5", "bleed": True}}
@@ -182,12 +187,13 @@ class Page(WithFolder):
         self.assertEqual(self.everything(), before)
 
     def test_print_page(self):
-        address = self.desk.begin({"year": "2026", "audience": "me", "language": "vi", "size": "A5", "bleed": True}, ['<section class="page"><img src="made:abc-300"></section>'], "<b>x</b>")
+        address = self.desk.begin({"year": "2026", "audience": "me", "language": "vi", "size": "A5", "bleed": True}, ['<section class="page"><img src="made:abc-300">src="made:x"</section>'], "<b>x</b>")
         self.desk.add("abc-300", b"\xff\xd8x")
         code, data, head = self.ask("GET", f"/print?k={self.server.key}&job={address}")
         self.assertEqual(code, 200)
         self.assertIn(b"size:437pt 612pt", data)
         self.assertIn(b"&lt;b&gt;x", data)
+        self.assertIn(b'&amp;id=abc-300">src="made:x"</section>', data)
         self.assertNotIn("script-src", head["Content-Security-Policy"])
         self.assertEqual(self.ask("GET", f"/made?k={self.server.key}&job={address}&id=abc-300")[1], b"\xff\xd8x")
 

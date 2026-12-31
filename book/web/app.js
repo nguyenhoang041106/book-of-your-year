@@ -199,14 +199,14 @@ function photos() {
 function detail(s) {
   const d = $("dialog"), c = choice(s.id), set = change => { setPhoto([s.id], change); };
   const isCover = S.book.cover === s.id;
-  d.replaceChildren(el("h2", {}, s.name), el("img", { class: "big", src: photoAddress(s), alt: s.name }),
+  d.replaceChildren(...[el("h2", {}, s.name), el("img", { class: "big", src: photoAddress(s), alt: s.name }),
     field("Words under it", text(c.caption ?? s.caption, x => { choice(s.id).caption = x; })),
     !s.date && s.how !== "project" && field("Month", select(c.month || "", [["", "Not in any month"], ...WORDS.en.months.map((n, i) => [`${S.book.year}-${String(i + 1).padStart(2, "0")}`, n])], x => set({ month: x })), "This photo has no date. Without a month it can only be on the cover."),
     tick(!!c.own, x => { choice(s.id).own = x; }, "On a page of its own"),
     tick(isCover, x => { S.book.cover = x ? s.id : ""; if (x) set({ on: true }); }, "On the cover"),
     tick(c.inside !== false, x => { choice(s.id).inside = x; }, "Inside the book"),
     el("p", { class: "soft" }, `${s.w} x ${s.h} pixels. Sharp up to ${Math.floor(Math.max(s.w, s.h) / 300 * 2.54)} cm on its long side.`),
-    el("div", { class: "bar" }, el("button", { class: "main", onclick: () => d.close() }, "Done")));
+    el("div", { class: "bar" }, el("button", { class: "main", onclick: () => d.close() }, "Done"))].filter(Boolean));
   d.onclose = () => { d.onclose = null; if (!c.on && (c.own || S.book.cover === s.id)) set({ on: true }); again(); };
   d.showModal();
 }
@@ -411,10 +411,10 @@ async function make() {
     number(use);
     const need = new Map(), html = use.map(p => {
       let i = 0;
-      return p.el.outerHTML.replace(/data-p="([a-z0-9]+)" data-v="[^"]*"/g, (_, id) => {
+      return p.el.outerHTML.replace(/(<img [^>]*?)data-p="([a-z0-9-]+)" data-v="[^"]*"/g, (_, before, id) => {
         const s = p.shots[i++], px = Math.min(s.natural, Math.ceil(s.w / 25.4 * 300)), name = `${id}-${px}`;
         need.set(name, [byId.get(id), px]);
-        return `src="made:${name}"`;
+        return `${before}src="made:${name}"`;
       });
     });
     address = await api("begin", { book: { year: b.year, audience: b.audience, language: b.language, size: b.size, bleed: b.bleed }, pages: html, title: `${b.title.trim() || WORDS[b.language].title} ${b.year}` });
