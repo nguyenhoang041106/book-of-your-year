@@ -1,0 +1,79 @@
+python3.10 -m unittest discover -s tests -t .
+Ran 32 tests in 3.014s
+
+OK
+
+python3.11 -m unittest discover -s tests -t .
+Ran 32 tests in 3.027s
+
+OK
+
+python3.12 -m unittest discover -s tests -t .
+Ran 32 tests in 3.041s
+
+OK
+
+python3.13 -m unittest discover -s tests -t .
+Ran 32 tests in 3.030s
+
+OK
+
+node --test tests/test_rules.mjs
+TAP version 13
+# Subtest: a full name stops the page, however it is written
+ok 1 - a full name stops the page, however it is written
+  ---
+  duration_ms: 33.177112
+  type: 'test'
+  ...
+# Subtest: other words do not
+ok 2 - other words do not
+  ---
+  duration_ms: 1.32661
+  type: 'test'
+  ...
+# Subtest: only the agreement of that person helps
+ok 3 - only the agreement of that person helps
+  ---
+  duration_ms: 0.403108
+  type: 'test'
+  ...
+# Subtest: a photo needs a whole answer
+ok 4 - a photo needs a whole answer
+  ---
+  duration_ms: 0.249766
+  type: 'test'
+  ...
+# Subtest: what each reader may see
+ok 5 - what each reader may see
+  ---
+  duration_ms: 0.269592
+  type: 'test'
+  ...
+# Subtest: rows keep every photo, its shape and the space
+ok 6 - rows keep every photo, its shape and the space
+  ---
+  duration_ms: 16.622808
+  type: 'test'
+  ...
+# Subtest: the mark of a page changes with its content
+ok 7 - the mark of a page changes with its content
+  ---
+  duration_ms: 18.071885
+  type: 'test'
+  ...
+# Subtest: both languages say everything
+ok 8 - both languages say everything
+  ---
+  duration_ms: 0.290077
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 164.325707

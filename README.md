@@ -22,7 +22,7 @@ The [guide with pictures](docs/GUIDE.md) goes once through everything. `examples
 7. Open **Make the PDF** and press the button. **Open the PDF** shows the book.
 8. Press **Stop** at the top right.
 
-If step 7 works on your computer, the rest will too: it uses every part of the program.
+If step 7 works on your computer, the main parts work there. Only choosing your own vault is then still untried.
 
 ## What goes in, and what does not
 

@@ -1,0 +1,167 @@
+node lab/whole.mjs me FOLDER (Chrome 143)
+
+ok   a wrong folder is said in words
+ok   no year, reader or language is chosen beforehand
+ok   nothing starts without them
+ok   nothing starts without a language
+ok   no photo is ticked beforehand
+ok   photos sent to people are not ticked with the rest
+ok   the page asks who else is in them
+ok   without an answer they are in no page
+ok   suggesting says what it ticked
+ok   the page is whole in every way
+ok   the cover asks first
+ok   no PDF before every page is decided
+ok   no page stops in a book for himself
+ok   the PDF is ready and nothing is wrong with it
+ok   the name of the file says year and reader
+ok   the number of pages can be divided by 4
+ok   A5
+ok   the Vietnamese words can be read out of the PDF
+ok   every font is inside
+ok   no picture carries a place or a camera
+ok   no picture is finer than the 300 dots per inch it needs
+ok   the program sees the same as pypdf
+ok   the list of what was left out lies beside it
+ok   a second print does not replace the first
+ok   after a new start every page is still approved
+ok   only the changed month has to be approved again
+ok   another size asks for every page again
+ok   Stop ends the program
+me: 28 good, 0 bad, 13 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs me FOLDER (Chrome 137)
+
+ok   a wrong folder is said in words
+ok   no year, reader or language is chosen beforehand
+ok   nothing starts without them
+ok   nothing starts without a language
+ok   no photo is ticked beforehand
+ok   photos sent to people are not ticked with the rest
+ok   the page asks who else is in them
+ok   without an answer they are in no page
+ok   suggesting says what it ticked
+ok   the page is whole in every way
+ok   the cover asks first
+ok   no PDF before every page is decided
+ok   no page stops in a book for himself
+ok   the PDF is ready and nothing is wrong with it
+ok   the name of the file says year and reader
+ok   the number of pages can be divided by 4
+ok   A5
+ok   the Vietnamese words can be read out of the PDF
+ok   every font is inside
+ok   no picture carries a place or a camera
+ok   no picture is finer than the 300 dots per inch it needs
+ok   the program sees the same as pypdf
+ok   the list of what was left out lies beside it
+ok   a second print does not replace the first
+ok   after a new start every page is still approved
+ok   only the changed month has to be approved again
+ok   another size asks for every page again
+ok   Stop ends the program
+me: 28 good, 0 bad, 13 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs others FOLDER (Chrome 143)
+
+ok   a book begun with another one keeps the ticks but no agreement
+ok   conversations with an AI are not suggested for others
+ok   no number of messages
+ok   the archive knows about money and health
+ok   no money or health in the figures
+ok   no names yet
+ok   a full name stops the page
+ok   the key does not get around it
+ok   People says on which page
+ok   with the agreement the page can be approved
+ok   a page with a name can be left out instead
+ok   the PDF for the family is ready
+ok   the page that was left out is not in it
+ok   the list names the page and the topics
+ok   each reader has a book of its own
+ok   for anyone only projects are suggested
+ok   own notes are said to be written for yourself
+others: 17 good, 0 bad, 8 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs sizes FOLDER (Chrome 143)
+
+ok   A5, vi, 1 on a page: whole
+ok   A5, vi, 3 on a page: whole
+ok   A5, vi, 4 on a page: whole
+ok   A5, en, 1 on a page: whole
+ok   A5, en, 3 on a page: whole
+ok   A5, en, 4 on a page: whole
+ok   A5 with a border, vi, 1 on a page: whole
+ok   A5 with a border, vi, 3 on a page: whole
+ok   A5 with a border, vi, 4 on a page: whole
+ok   A5 with a border, en, 1 on a page: whole
+ok   A5 with a border, en, 3 on a page: whole
+ok   A5 with a border, en, 4 on a page: whole
+ok   A4, vi, 3 on a page: whole
+ok   A4, en, 1 on a page: whole
+ok   A4, en, 3 on a page: whole
+ok   A4, en, 4 on a page: whole
+ok   A4 with a border, vi, 3 on a page: whole
+ok   A4 with a border, en, 1 on a page: whole
+ok   A4 with a border, en, 3 on a page: whole
+ok   A4 with a border, en, 4 on a page: whole
+ok   square, vi, 3 on a page: whole
+ok   square, en, 1 on a page: whole
+ok   square, en, 3 on a page: whole
+ok   square, en, 4 on a page: whole
+ok   square with a border, vi, 3 on a page: whole
+ok   square with a border, en, 1 on a page: whole
+ok   square with a border, en, 3 on a page: whole
+ok   square with a border, en, 4 on a page: whole
+ok   A4 with a border: 216 x 303 mm, nothing wrong
+ok   square with a border: 216 x 216 mm, nothing wrong
+ok   square: 210 x 210 mm, nothing wrong
+sizes: 31 good, 0 bad, 16 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs faults FOLDER (Chrome 143)
+
+ok   a second window cannot overwrite the first
+ok   the same photo twice in a list is two photos
+ok   signs of HTML in a note stay plain words
+ok   a word without an end is broken, not cut
+ok   a title that does not fit stops the cover
+ok   a photo that is gone is named, and no PDF is made
+ok   once it is back the PDF is made
+ok   the odd words are in the PDF as words
+ok   a program that ended is said in words
+ok   without Edge and Chrome the pages can be opened by hand
+ok   and they are all there with their pictures
+ok   the same paper comes out by hand
+ok   the vault is as it was
+faults: 13 good, 0 bad, 15 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs many FOLDER (Chrome 143)
+
+ok   400 photos of May are there
+ok   the pages are laid out in 647 ms
+ok   the pages are whole
+ok   the PDF is ready after 33 s
+     The PDF is ready. 160 pages, 148.2 x 209.9 mm, 41.0 MB, all fonts inside.
+many: 4 good, 0 bad, 36 s
+
+------------------------------------------------------------
+
+node lab/whole.mjs first FOLDER (Chrome 143)
+
+ok   20 pages approved with the key A
+ok   the PDF is ready
+     The PDF is ready. 20 pages, 148.2 x 209.9 mm, 0.2 MB, all fonts inside.
+ok   everything lies in the folder of the program
+ok   a book without any photo has its fonts too
+ok   Stop ends the program
+first: 5 good, 0 bad, 4 s
