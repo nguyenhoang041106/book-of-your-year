@@ -270,7 +270,7 @@ function projects() {
 // 6. own words
 function words() {
   const b = S.book, use = rule(b.audience, "own");
-  return [el("h1", {}, "Your words"), el("p", {}, "A few lines for a month say more than ten photos. A month with no words, events or photos has no page."),
+  return [el("h1", {}, "Your words"), el("p", {}, "Write a few lines for any month. A month with no words, events or photos has no page."),
     WORDS.en.months.map((n, i) => {
       const m = `${b.year}-${String(i + 1).padStart(2, "0")}`, own = S.data.own.filter(o => o.month === m), box = area(b.months[m]?.words || "", x => { b.months[m] = { words: x }; }, { rows: 3 });
       return [field(n, box), own.length > 0 && el("div", { class: "field" }, el("span"), el("details", {}, el("summary", {}, `${count(own.length, "own note")} in the archive${use === "offer" ? ", written for yourself" : ""}`),
@@ -339,7 +339,7 @@ function decide(what) {
   const keep = S.pages;
   changed();
   S.pages = keep;  // the pages are the same, only the answer is new
-  if (stateOf(p) && S.at < S.pages.length - 1) S.at++;
+  if (stateOf(p)) S.at = undecided(S.at);
   showPage();
 }
 addEventListener("keydown", e => {
@@ -363,7 +363,8 @@ export function leftOut() {
   const cannot = all.filter(s => !s.kind);
   add(cannot.length, `${count(cannot.length, "picture")} that cannot be shown: ${cannot.slice(0, 20).map(s => `${s.name} (${s.why})`).join(", ")}${cannot.length > 20 ? " and more" : ""}.`);
   add(d.videos, `${count(d.videos, "video")}.`);
-  add(chats, `${count(chats, "conversation")} with an AI, and ${count(posts, "post")}, that you did not tick.`);
+  add(chats, `${count(chats, "conversation")} with an AI that you did not tick.`);
+  add(posts, `${count(posts, "post")} that you did not tick.`);
   const quiet = [...new Set(d.chats.flatMap(c => c.topics).filter(t => kept(b.audience, t)))];
   add(quiet.length, `${list(quiet)} as a topic in the figures, because others will see the book.`);
   const no = d.projects.filter(p => !b.projects[p.id]?.on);
@@ -385,14 +386,14 @@ function pdf() {
 }
 
 async function smaller(shot, px) {
-  const img = new Image();
-  img.src = photoAddress(shot);
-  try { await img.decode(); } catch { throw new Error(`${shot.name} can no longer be read. Go to the Photos screen, untick it, and look at its page again.`); }
-  const c = el("canvas", { width: px, height: Math.max(1, Math.round(px * img.naturalHeight / img.naturalWidth)) }), g = c.getContext("2d");
+  const answer = await fetch(photoAddress(shot)), whole = answer.ok && await createImageBitmap(await answer.blob()).catch(() => null);
+  if (!whole) throw new Error(`${shot.name} can no longer be read. Go to the Photos screen, untick it, and look at its page again.`);
+  const c = el("canvas", { width: px, height: Math.max(1, Math.round(px * whole.height / whole.width)) }), g = c.getContext("2d");
   g.fillStyle = "#fff";
   g.fillRect(0, 0, c.width, c.height);
   g.imageSmoothingQuality = "high";
-  g.drawImage(img, 0, 0, c.width, c.height);
+  g.drawImage(whole, 0, 0, c.width, c.height);
+  whole.close();  // a big photo takes 50 MB while it is open
   return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(new Error(`${shot.name} could not be prepared.`)), "image/jpeg", .9));
 }
 async function make() {
@@ -418,11 +419,15 @@ async function make() {
     });
     address = await api("begin", { book: { year: b.year, audience: b.audience, language: b.language, size: b.size, bleed: b.bleed }, pages: html, title: `${b.title.trim() || WORDS[b.language].title} ${b.year}` });
     let n = 0;
-    for (const [name, [shot, px]] of need) {
-      await api(`picture?id=${name}`, await smaller(shot, px));
-      bar.value = ++n / (need.size + 1);
-      say.textContent = `Preparing the photos: ${n} of ${need.size}`;
-    }
+    const waiting = [...need], work = async () => {
+      for (let one; one = waiting.shift();) {
+        const [name, [shot, px]] = one;
+        try { await api(`picture?id=${name}`, await smaller(shot, px)); } catch (e) { waiting.length = 0; throw e; }
+        bar.value = ++n / (need.size + 1);
+        say.textContent = `Preparing the photos: ${n} of ${need.size}`;
+      }
+    };
+    await Promise.all([work(), work(), work()]);  // three at a time
     say.textContent = "The browser is making the PDF…";
     bar.removeAttribute("value");
     const left = [`What was left out of the book ${b.year} for ${AUDIENCES[b.audience].name.toLowerCase()}`, "", ...leftOut().map(t => "- " + t), ""].join("\n");

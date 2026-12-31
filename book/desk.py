@@ -179,9 +179,11 @@ def wrong(said, job):
     want = paper(job["book"])
     if any(abs(a - b) > .6 for size in said["sizes"] for a, b in zip(size, want)) or not said["sizes"]:
         out.append(f"The paper is not {want[0]} x {want[1]} mm.")
-    if not said["inside"]:
+    if said["drawn"]:
+        out.append("This version of the browser put the letters in as drawings. They print, but a bit less sharp, and some print shops refuse them. Update Edge or Chrome and make the PDF again.")
+    elif not said["inside"]:
         out.append("Not every font is inside the file.")
-    if not any("Literata" in f for f in said["fonts"]):
+    elif not any("Literata" in f for f in said["fonts"]):
         out.append("The font of the book is missing.")
     return out
 

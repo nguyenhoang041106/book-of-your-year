@@ -89,5 +89,6 @@ def read(path):
     pages = len(re.findall(rb"/Type\s*/Page(?![A-Za-z])", objects))
     boxes = {tuple(round(float(x) / 72 * 25.4, 1) for x in m[1].split()[2:4]) for m in re.finditer(rb"/MediaBox\s*\[([^\]]+)\]", objects)}
     fonts = {m[1].decode("latin-1") for m in re.finditer(rb"/FontName\s*/([^\s/<>\[\]()]+)", objects)}
-    return {"pages": pages, "sizes": sorted(boxes), "fonts": sorted(f.split("+")[-1] for f in fonts), "inside": len(re.findall(rb"/FontFile[23]?\s", objects)) >= len(fonts) > 0,
+    drawn = len(re.findall(rb"/Subtype\s*/Type3\b", objects))  # letters as little drawings: what browsers before 2025 did with fonts of a page
+    return {"pages": pages, "drawn": drawn, "sizes": sorted(boxes), "fonts": sorted(f.split("+")[-1] for f in fonts), "inside": len(re.findall(rb"/FontFile[23]?\s", objects)) >= len(fonts) > 0,
             "bytes": len(data)}

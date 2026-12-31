@@ -18,6 +18,7 @@ main button:hover, dialog button:hover, header button:hover { border-color: var(
 button.main { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600 } button.main:hover { filter: brightness(1.12) } button:disabled { opacity: .45; cursor: default }
 main button.quiet, header button.quiet, dialog button.quiet { border-color: transparent; background: none; text-decoration: underline; text-underline-offset: 3px; padding: 6px 4px }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px }
+main:focus-visible { outline: 0 }
 input[type=text], textarea, select { border: 1px solid #aab3b8; border-radius: 5px; padding: 6px 9px; background: #fff; width: 100% } textarea { resize: vertical; min-height: 68px; line-height: 1.45 }
 input[type=checkbox], input[type=radio] { width: 17px; height: 17px; accent-color: var(--ink); margin: 0; flex: none }
 label.tick { display: flex; gap: 9px; align-items: flex-start } label.tick input { margin-top: 3px }

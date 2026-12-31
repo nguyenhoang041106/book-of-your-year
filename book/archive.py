@@ -3,7 +3,6 @@ import hashlib
 import os
 import re
 from urllib.parse import unquote
-from urllib.request import url2pathname
 
 from . import Problem, notes, pictures
 
@@ -175,7 +174,7 @@ class Archive:
                     said.append(notes.words(x))
             shot["caption"] = " · ".join(said)
             path, why = None, ""
-            link = re.match(r"\[((?:\\.|[^\]\\])*)\]\(<?file:///?(.+?)>?\)", name)
+            link = re.match(r"\[((?:\\.|[^\]\\])*)\]\(<?file:(//.+?)>?\)", name)
             if shown:
                 path = self.files.get(shown[1].strip())
                 why = "" if path else "The copy in the archive is gone."
@@ -210,8 +209,9 @@ class Archive:
         return shot
 
 
-def _local(address):
-    address = address.replace("\\(", "(").replace("\\)", ")")
-    if os.name == "nt":
-        return url2pathname("///" + address)
-    return "/" + unquote(address).lstrip("/")
+def _local(address, windows=os.name == "nt"):
+    """The path in a link: ///C:/Users/... or //server/folder/... on Windows, ///home/... elsewhere."""
+    path = unquote(address)
+    if not windows:
+        return path[2:]
+    return (path[3:] if path.startswith("///") else path).replace("/", "\\")

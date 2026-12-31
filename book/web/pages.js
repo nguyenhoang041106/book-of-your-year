@@ -12,7 +12,7 @@ export function el(tag, props = {}, ...inside) {
     else if (k in e && k !== "list" && k !== "form") e[k] = v;
     else e.setAttribute(k, v);
   }
-  e.append(...inside.flat().filter(x => x !== null && x !== undefined && x !== false));
+  e.append(...inside.flat(9).filter(x => x !== null && x !== undefined && x !== false));
   return e;
 }
 

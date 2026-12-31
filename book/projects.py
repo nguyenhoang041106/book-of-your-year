@@ -1,4 +1,5 @@
 """Reads the project notes of the vault: what each project is, and what happened in it on which day."""
+import datetime
 import os
 import re
 
@@ -51,7 +52,7 @@ def read(folder, vault):
         lines = {}
         for day, said in [(m[1], m[2]) for m in DATED.finditer(code_free)] + [(m[2], m[1]) for m in DONE.finditer(code_free)]:
             said = notes.words(re.sub(r"\s*✅.*$", "", said)).strip()
-            if said and notes.DAY.fullmatch(day):
+            if said and _day(day):
                 lines[key("line", os.path.relpath(path, vault), day, said)] = {"date": day, "text": said}
         shots = []
         for m in SHOWN.finditer(code_free):
@@ -77,7 +78,10 @@ def _files(vault):
 
 def _day(value):
     m = notes.DAY.match(value or "")
-    return m[0] if m else ""
+    try:
+        return datetime.date.fromisoformat(m[0]).isoformat() if m else ""
+    except ValueError:
+        return ""
 
 
 def _about(text):
