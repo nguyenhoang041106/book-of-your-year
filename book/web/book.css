@@ -1,0 +1,76 @@
+/* The printed pages. The page on the screen and the page in the PDF both use this file. */
+@font-face { font-family: Literata; src: url(/fonts/Literata-Regular.ttf); font-weight: 400 }
+@font-face { font-family: Literata; src: url(/fonts/Literata-SemiBold.ttf); font-weight: 600 }
+@font-face { font-family: Literata; src: url(/fonts/Literata-Italic.ttf); font-weight: 400; font-style: italic }
+@font-face { font-family: "Literata Display"; src: url(/fonts/Literata-Display.ttf) }
+@font-face { font-family: "Be Vietnam Pro"; src: url(/fonts/BeVietnamPro-Regular.ttf); font-weight: 400 }
+@font-face { font-family: "Be Vietnam Pro"; src: url(/fonts/BeVietnamPro-SemiBold.ttf); font-weight: 600 }
+
+body.print { margin: 0; background: #fff }
+body.print .page { break-after: page; break-inside: avoid }
+body.print .page:last-child { break-after: auto }
+
+.page { position: relative; box-sizing: border-box; width: calc(var(--w) + 2 * var(--b)); height: calc(var(--h) + 2 * var(--b)); overflow: hidden; background: #fff; color: #23211e;
+  font: 400 calc(var(--u) * 3.3)/1.52 Literata, Cambria, "Times New Roman", "Segoe UI Emoji", serif; text-align: left; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-kerning: normal }
+.page * { box-sizing: border-box }
+.page h1, .page h3, .page p, .page figure { margin: 0; font-weight: 400 }
+.page .box { position: absolute; top: calc(var(--b) + var(--u) * 17); left: calc(var(--b) + var(--u) * 18); width: calc(var(--w) - var(--u) * 31); height: calc(var(--h) - var(--u) * 36);
+  overflow: hidden; overflow-wrap: anywhere; display: flow-root }
+.page.left .box { left: calc(var(--b) + var(--u) * 13) }
+.page .foot { position: absolute; bottom: calc(var(--b) + var(--u) * 9); left: calc(var(--b) + var(--u) * 18); right: calc(var(--b) + var(--u) * 13); display: flex; justify-content: space-between;
+  font: 400 calc(var(--u) * 2.3)/1.2 "Be Vietnam Pro", "Segoe UI", sans-serif; color: #6d6862 }
+.page.left .foot { left: calc(var(--b) + var(--u) * 13); right: calc(var(--b) + var(--u) * 18); flex-direction: row-reverse }
+.page .foot .running { max-width: 80%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+
+.page h1 { font: 400 calc(var(--u) * 11)/1.12 "Literata Display", Literata, Cambria, serif; color: var(--ink); letter-spacing: -.01em; padding-bottom: calc(var(--u) * 6) }
+.page h3 { font: 600 calc(var(--u) * 3.4)/1.4 Literata, Cambria, serif }
+.page p { white-space: pre-line }
+.page .say { font-size: calc(var(--u) * 3.9); line-height: 1.55; padding-bottom: calc(var(--u) * 3.4) }
+.page .event { display: grid; grid-template-columns: calc(var(--u) * 17) 1fr; padding: calc(var(--u) * 2.4) 0; border-top: calc(var(--u) * .15) solid #d9d4cc }
+.page .say + .event { margin-top: calc(var(--u) * 2.6) }
+.page .event time { font: 600 calc(var(--u) * 2.6)/calc(var(--u) * 5) "Be Vietnam Pro", "Segoe UI", sans-serif; color: var(--ink) }
+.page .kind { font: 600 calc(var(--u) * 2.5)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif; color: var(--ink); padding-bottom: calc(var(--u) * 1.2) }
+.page .facts { font: 400 calc(var(--u) * 2.7)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif; color: #6d6862; margin-top: calc(var(--u) * -3.6); padding-bottom: calc(var(--u) * 5.6) }
+
+.page img { display: block; object-fit: cover; background: #e8e4dd }
+.page img.full { position: absolute; inset: 0; width: 100%; height: 100% }
+.page .box.middle { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: calc(var(--u) * 4) }
+.page .row { display: flex; justify-content: center; gap: calc(var(--u) * 4) }
+.page figcaption { font: 400 calc(var(--u) * 2.5)/calc(var(--u) * 3.5) "Be Vietnam Pro", "Segoe UI", sans-serif; color: #4d4944; height: calc(var(--u) * 9); padding-top: calc(var(--u) * 1.5); overflow: hidden }
+.page figcaption.small { font-size: calc(var(--u) * 2.2) }
+.page figcaption b { font-weight: 600; color: var(--ink) }
+.page .after { padding-top: calc(var(--u) * 7) }
+.page .after .row { justify-content: flex-start }
+.page .after .row + .row { padding-top: calc(var(--u) * 4) }
+.page h1 + .after { padding-top: 0 }
+.page.edge .foot { display: none }
+.page.edge .box { display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start }
+.page.edge figcaption { height: auto; background: #fff; padding: calc(var(--u) * 1.6) calc(var(--u) * 2.4) }
+
+.page.cover .foot, .page.back .foot, .page.closing .foot { display: none }
+.page.cover, .page.back { background: var(--ink); color: #fff }
+.page.cover .box { display: flex; flex-direction: column; justify-content: flex-end }
+.page.cover .title { position: relative }
+.page.cover .big { font: 400 calc(var(--u) * 14)/1.08 "Literata Display", Literata, Cambria, serif }
+.page.cover .year { font: 400 calc(var(--u) * 38)/1 "Literata Display", Literata, Cambria, serif; letter-spacing: -.03em; margin-left: calc(var(--u) * -1.6); padding: calc(var(--u) * 1) 0 calc(var(--u) * 4) }
+.page.cover p { font-size: calc(var(--u) * 4.4); line-height: 1.45 }
+.page.cover .name { font: 600 calc(var(--u) * 3.2)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif; padding-top: calc(var(--u) * 5) }
+.page.cover .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 62%; background: linear-gradient(to top, rgb(0 0 0 / .78), rgb(0 0 0 / .55) 45%, rgb(0 0 0 / 0)) }
+.page.back .box { display: flex; align-items: center; justify-content: center; font: 400 calc(var(--u) * 7)/1 "Literata Display", Literata, serif }
+
+.page .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 5) calc(var(--u) * 8); padding-bottom: calc(var(--u) * 8) }
+.page .tiles div { border-top: calc(var(--u) * .3) solid var(--ink); padding-top: calc(var(--u) * 1.6) }
+.page .tiles b { display: block; font: 400 calc(var(--u) * 12)/1.05 "Literata Display", Literata, Cambria, serif; color: var(--ink) }
+.page .tiles span { font: 400 calc(var(--u) * 2.8)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif }
+.page .chart { padding: calc(var(--u) * 3) 0 calc(var(--u) * 7) }
+.page .chart h3 { font: 600 calc(var(--u) * 2.8)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif; padding-bottom: calc(var(--u) * 3) }
+.page .chart u, .page .chart i, .page .chart em { text-decoration: none; font: 400 calc(var(--u) * 2.4)/1.4 "Be Vietnam Pro", "Segoe UI", sans-serif; display: block }
+.page .bars { display: grid; grid-template-columns: repeat(12, 1fr); gap: calc(var(--u) * 2.4); height: calc(var(--u) * 31) }
+.page .bars > div { display: flex; flex-direction: column; justify-content: flex-end; text-align: center }
+.page .bars u { background: var(--ink); border-radius: calc(var(--u) * .8) calc(var(--u) * .8) 0 0 }
+.page .bars em { border-top: calc(var(--u) * .2) solid #b9b3a9; padding-top: calc(var(--u) * .8); color: #6d6862; margin: 0 calc(var(--u) * -1.2) }
+.page .topics > div { display: grid; grid-template-columns: calc(var(--u) * 34) auto 1fr; align-items: center; gap: calc(var(--u) * 2); padding: calc(var(--u) * .7) 0 }
+.page .topics span { font: 400 calc(var(--u) * 2.6)/1.3 "Be Vietnam Pro", "Segoe UI", sans-serif }
+.page .topics u { background: var(--ink); height: calc(var(--u) * 3); border-radius: 0 calc(var(--u) * .8) calc(var(--u) * .8) 0 }
+.page.closing .made { font: 400 calc(var(--u) * 2.5)/1.55 "Be Vietnam Pro", "Segoe UI", sans-serif; color: #6d6862; padding-top: calc(var(--u) * 8) }
+.page.blank .foot { display: none }

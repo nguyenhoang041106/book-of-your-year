@@ -1,0 +1,5 @@
+__pycache__/
+dist/
+/My books/
+/settings.json
+.ruff_cache/

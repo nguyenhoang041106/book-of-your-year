@@ -1,0 +1,1194 @@
+{
+ "version": 2,
+ "zone_minutes": 420,
+ "chats": {
+  "ChatGPT:11cc8184-1564-5dc5-bc63-99e904c97e10": {
+   "service": "ChatGPT",
+   "title": "Op-amp comparator with hysteresis",
+   "started": "2026-03-03T15:15:00Z",
+   "messages": 6,
+   "months": {
+    "2026-03": 6
+   },
+   "short": "**You:** My comparator output flickers near the threshold. How do I add hysteresis?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/11cc8184-1564-5dc5-bc63-99e904c97e10)"
+  },
+  "ChatGPT:1626a0dc-d4a2-5c2f-955b-cd6e74da237d": {
+   "service": "ChatGPT",
+   "title": "Packing list for the mountains",
+   "started": "2026-07-17T13:30:00Z",
+   "messages": 2,
+   "months": {
+    "2026-07": 2
+   },
+   "short": "**You:** Three days in the mountains in July, one small backpack. What do I take?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/1626a0dc-d4a2-5c2f-955b-cd6e74da237d)"
+  },
+  "ChatGPT:23049128-34a4-5b8d-bdde-1c718dfc72aa": {
+   "service": "ChatGPT",
+   "title": "A better word for good",
+   "started": "2026-12-02T15:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-12": 2
+   },
+   "short": "**You:** I use good too often in essays.\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/23049128-34a4-5b8d-bdde-1c718dfc72aa)"
+  },
+  "ChatGPT:4fb9973f-c156-5707-a4b9-ebb5047a06d2": {
+   "service": "ChatGPT",
+   "title": "Đồng hồ LED chạy chậm",
+   "started": "2026-11-22T02:00:00Z",
+   "messages": 6,
+   "months": {
+    "2026-11": 6
+   },
+   "short": "**You:** Đồng hồ của mình chậm 4 phút mỗi ngày, có phải do thạch anh không?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/4fb9973f-c156-5707-a4b9-ebb5047a06d2)"
+  },
+  "ChatGPT:59ec24d9-8a1e-5bf3-aa99-5a27b9514da3": {
+   "service": "ChatGPT",
+   "title": "Unit check",
+   "started": "2026-04-01T12:15:00Z",
+   "messages": 2,
+   "months": {
+    "2026-04": 2
+   },
+   "short": "**You:** Is 1 kWh the same as 3.6 MJ?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/59ec24d9-8a1e-5bf3-aa99-5a27b9514da3)"
+  },
+  "ChatGPT:836038c6-f775-550d-aef8-7e8eb9d74dae": {
+   "service": "ChatGPT",
+   "title": "Colour code of a resistor",
+   "started": "2026-08-05T10:45:00Z",
+   "messages": 2,
+   "months": {
+    "2026-08": 2
+   },
+   "topics": [
+    "Programming",
+    "Electronics"
+   ],
+   "short": "**You:** Brown, black, orange, gold: which value?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/836038c6-f775-550d-aef8-7e8eb9d74dae)"
+  },
+  "ChatGPT:a58a845c-5fd1-5523-8fd3-da0a07376bea": {
+   "service": "ChatGPT",
+   "title": "A better word for good",
+   "started": "2026-12-06T14:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-12": 2
+   },
+   "short": "**You:** I use good too often in essays.\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/a58a845c-5fd1-5523-8fd3-da0a07376bea)"
+  },
+  "ChatGPT:a97dc7a4-799e-52b1-b198-b36acf76b771": {
+   "service": "ChatGPT",
+   "title": "Colour code of a resistor",
+   "started": "2026-08-12T13:55:00Z",
+   "messages": 2,
+   "months": {
+    "2026-08": 2
+   },
+   "topics": [
+    "Programming",
+    "Electronics"
+   ],
+   "short": "**You:** Brown, black, orange, gold: which value?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/a97dc7a4-799e-52b1-b198-b36acf76b771)"
+  },
+  "ChatGPT:ce53585b-f402-5b29-8943-4ba0ee34e412": {
+   "service": "ChatGPT",
+   "title": "Mạch cầu ba pha",
+   "started": "2026-09-30T15:05:00Z",
+   "messages": 4,
+   "months": {
+    "2026-09": 4
+   },
+   "topics": [
+    "Electronics"
+   ],
+   "short": "**You:** Vì sao cần điện trở phanh khi động cơ giảm tốc?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/ce53585b-f402-5b29-8943-4ba0ee34e412)"
+  },
+  "ChatGPT:f2524f11-73b7-582d-b86b-4a6e8473e6e1": {
+   "service": "ChatGPT",
+   "title": "Why does my line sensor drift in sunlight",
+   "started": "2026-05-10T16:30:00Z",
+   "messages": 10,
+   "months": {
+    "2026-05": 10
+   },
+   "topics": [
+    "Electronics"
+   ],
+   "short": "**You:** The readings of my line sensor change when the sun comes in.\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**ChatGPT:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://chatgpt.com/c/f2524f11-73b7-582d-b86b-4a6e8473e6e1)"
+  },
+  "Claude:092978de-b234-5cec-838b-88c05cae541b": {
+   "service": "Claude",
+   "title": "Colour code of a resistor",
+   "started": "2026-02-08T07:40:00Z",
+   "messages": 2,
+   "months": {
+    "2026-02": 2
+   },
+   "topics": [
+    "Programming",
+    "Electronics"
+   ],
+   "short": "**You:** Brown, black, orange, gold: which value?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/092978de-b234-5cec-838b-88c05cae541b)"
+  },
+  "Claude:0a8b6b18-5518-562b-b71b-2cddaf2a1709": {
+   "service": "Claude",
+   "title": "Đọc datasheet của cảm biến",
+   "started": "2026-05-28T11:00:00Z",
+   "messages": 4,
+   "months": {
+    "2026-05": 4
+   },
+   "topics": [
+    "Electronics"
+   ],
+   "short": "**You:** Trong datasheet, dòng \"typical\" khác \"maximum\" thế nào?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/0a8b6b18-5518-562b-b71b-2cddaf2a1709)"
+  },
+  "Claude:0e54dcdd-fc32-577c-ba22-9b1ed802fd1a": {
+   "service": "Claude",
+   "title": "Tuning the PID loop of a line follower",
+   "started": "2026-09-14T13:10:00Z",
+   "messages": 14,
+   "months": {
+    "2026-09": 14
+   },
+   "topics": [
+    "Automation"
+   ],
+   "opening": "My robot swings from side to side on straight parts. Where do I start?",
+   "path": "Chats/2026-09/2026-09-14 Tuning the PID loop of a line follower.md"
+  },
+  "Claude:10fa2602-54ba-5fab-a5a6-c547f6c2f515": {
+   "service": "Claude",
+   "title": "Lời cảm ơn cho nhóm",
+   "started": "2026-08-22T09:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-08": 2
+   },
+   "short": "**You:** Viết giúp mình một lời cảm ơn ngắn cho nhóm đồ án.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/10fa2602-54ba-5fab-a5a6-c547f6c2f515)"
+  },
+  "Claude:1615fada-ec69-58ad-8e25-8a997a237133": {
+   "service": "Claude",
+   "title": "Song ideas for the guitar",
+   "started": "2026-12-06T12:30:00Z",
+   "messages": 4,
+   "months": {
+    "2026-12": 4
+   },
+   "topics": [
+    "Music"
+   ],
+   "short": "**You:** Give me a chord row in E minor for a slow song.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/1615fada-ec69-58ad-8e25-8a997a237133)"
+  },
+  "Claude:1e601af1-9ae7-5dc0-951a-6edf388ca557": {
+   "service": "Claude",
+   "title": "Dịch một câu",
+   "started": "2026-09-04T10:15:00Z",
+   "messages": 2,
+   "months": {
+    "2026-09": 2
+   },
+   "topics": [
+    "English"
+   ],
+   "short": "**You:** Dịch câu này sang tiếng Việt: measure twice, cut once.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/1e601af1-9ae7-5dc0-951a-6edf388ca557)"
+  },
+  "Claude:2173f2da-c04e-5f14-b01f-9e5315c8cc7f": {
+   "service": "Claude",
+   "title": "Dịch một câu",
+   "started": "2026-03-27T12:50:00Z",
+   "messages": 2,
+   "months": {
+    "2026-03": 2
+   },
+   "topics": [
+    "English"
+   ],
+   "short": "**You:** Dịch câu này sang tiếng Việt: measure twice, cut once.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/2173f2da-c04e-5f14-b01f-9e5315c8cc7f)"
+  },
+  "Claude:29d55b3e-a61a-5427-940a-a6735c142de6": {
+   "service": "Claude",
+   "title": "Đạp xe quanh hồ",
+   "started": "2026-04-26T01:20:00Z",
+   "messages": 2,
+   "months": {
+    "2026-04": 2
+   },
+   "short": "**You:** Đường vòng quanh hồ khoảng 17 km, mang theo gì cho hai tiếng?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/29d55b3e-a61a-5427-940a-a6735c142de6)"
+  },
+  "Claude:34a3236e-8652-5176-8881-dbdea18826c6": {
+   "service": "Claude",
+   "title": "Choosing a motor for a small robot",
+   "started": "2026-04-12T12:05:00Z",
+   "messages": 8,
+   "months": {
+    "2026-04": 8
+   },
+   "topics": [
+    "Automation"
+   ],
+   "short": "**You:** N20 or TT motor for a robot of 400 grams that has to go 1 m/s?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/34a3236e-8652-5176-8881-dbdea18826c6)"
+  },
+  "Claude:34acf027-7a88-55cd-b650-4b26dbc5f106": {
+   "service": "Claude",
+   "title": "Đổi đơn vị áp suất",
+   "started": "2026-01-20T05:55:00Z",
+   "messages": 2,
+   "months": {
+    "2026-01": 2
+   },
+   "short": "**You:** 1 bar bằng bao nhiêu kPa?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/34acf027-7a88-55cd-b650-4b26dbc5f106)"
+  },
+  "Claude:36dac3b4-8c3c-5cbe-9e17-d8f30e1d8fdd": {
+   "service": "Claude",
+   "title": "Định luật Ohm",
+   "started": "2026-11-14T05:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-11": 2
+   },
+   "short": "**You:** Điện trở 220 ohm ở 5 V thì dòng bao nhiêu?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/36dac3b4-8c3c-5cbe-9e17-d8f30e1d8fdd)"
+  },
+  "Claude:4a775469-b3a2-5f52-81c5-81e859be6372": {
+   "service": "Claude",
+   "title": "Fish feeder with a servo",
+   "started": "2026-08-08T14:00:00Z",
+   "messages": 12,
+   "months": {
+    "2026-08": 12
+   },
+   "topics": [
+    "Automation"
+   ],
+   "opening": "I want a servo to turn a small drum that drops fish food twice a day.",
+   "path": "Chats/2026-08/2026-08-08 Fish feeder with a servo.md"
+  },
+  "Claude:5fd426b6-b568-52e7-9ecd-9de553b38a1e": {
+   "service": "Claude",
+   "title": "Unit check",
+   "started": "2026-10-01T14:00:00Z",
+   "messages": 2,
+   "months": {
+    "2026-10": 2
+   },
+   "short": "**You:** Is 1 kWh the same as 3.6 MJ?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/5fd426b6-b568-52e7-9ecd-9de553b38a1e)"
+  },
+  "Claude:606f3727-e757-51e0-b192-7ef401eb7f7b": {
+   "service": "Claude",
+   "title": "First PCB in KiCad",
+   "started": "2026-10-25T08:00:00Z",
+   "messages": 10,
+   "months": {
+    "2026-10": 10
+   },
+   "topics": [
+    "Electronics"
+   ],
+   "opening": "Which design rules should a beginner set before drawing a two layer board?",
+   "path": "Chats/2026-10/2026-10-25 First PCB in KiCad.md"
+  },
+  "Claude:61b8e1c3-0f2e-5c94-9282-cc760c5b8338": {
+   "service": "Claude",
+   "title": "Kế hoạch tham quan nhà máy",
+   "started": "2026-03-21T07:40:00Z",
+   "messages": 2,
+   "months": {
+    "2026-03": 2
+   },
+   "short": "**You:** Lớp mình đi tham quan nhà máy, nên hỏi kỹ sư những câu gì?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/61b8e1c3-0f2e-5c94-9282-cc760c5b8338)"
+  },
+  "Claude:7bfa0f7b-a94a-5fbf-b37b-14ef9f9cb68c": {
+   "service": "Claude",
+   "title": "Dịch một câu",
+   "started": "2026-03-15T03:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-03": 2
+   },
+   "topics": [
+    "English"
+   ],
+   "short": "**You:** Dịch câu này sang tiếng Việt: measure twice, cut once.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/7bfa0f7b-a94a-5fbf-b37b-14ef9f9cb68c)"
+  },
+  "Claude:7dad4936-b375-5e8f-bbbd-2733f4682b20": {
+   "service": "Claude",
+   "title": "Định luật Ohm",
+   "started": "2026-05-25T04:50:00Z",
+   "messages": 2,
+   "months": {
+    "2026-05": 2
+   },
+   "short": "**You:** Điện trở 220 ohm ở 5 V thì dòng bao nhiêu?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/7dad4936-b375-5e8f-bbbd-2733f4682b20)"
+  },
+  "Claude:87f07905-6f88-53d4-af20-54e55b4d548e": {
+   "service": "Claude",
+   "title": "Nhìn lại một năm",
+   "started": "2026-12-19T14:45:00Z",
+   "messages": 8,
+   "months": {
+    "2026-12": 8
+   },
+   "short": "**You:** Hỏi mình mười câu để nhìn lại năm 2026.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/87f07905-6f88-53d4-af20-54e55b4d548e)"
+  },
+  "Claude:953027ff-4def-58ca-ad70-15f640d98a90": {
+   "service": "Claude",
+   "title": "Unit check",
+   "started": "2026-10-17T01:35:00Z",
+   "messages": 2,
+   "months": {
+    "2026-10": 2
+   },
+   "short": "**You:** Is 1 kWh the same as 3.6 MJ?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/953027ff-4def-58ca-ad70-15f640d98a90)"
+  },
+  "Claude:9a9d952c-3b32-519c-a3f1-29e376793667": {
+   "service": "Claude",
+   "title": "ESP32 counts every edge twice",
+   "started": "2026-11-09T16:10:00Z",
+   "messages": 4,
+   "months": {
+    "2026-11": 4
+   },
+   "topics": [
+    "Electronics"
+   ],
+   "short": "**You:** My ESP32 counts every edge of the wheel sensor twice. The interrupt is on CHANGE.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/9a9d952c-3b32-519c-a3f1-29e376793667)"
+  },
+  "Claude:9f16ae62-5f07-5a56-a7d4-6f520d159fe9": {
+   "service": "Claude",
+   "title": "Mục tiêu năm 2026",
+   "started": "2026-01-08T14:10:00Z",
+   "messages": 4,
+   "months": {
+    "2026-01": 4
+   },
+   "short": "**You:** Giúp mình viết ba mục tiêu cho năm nay: đọc sách, tập guitar, làm một con robot.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/9f16ae62-5f07-5a56-a7d4-6f520d159fe9)"
+  },
+  "Claude:b76ca1e2-2085-572c-a1b9-09e95b3601d4": {
+   "service": "Claude",
+   "title": "Tính tổn hao dây dẫn",
+   "started": "2026-06-29T03:10:00Z",
+   "messages": 4,
+   "months": {
+    "2026-06": 4
+   },
+   "short": "**You:** Dây 1,5 mm² dài 30 m chịu dòng 10 A thì sụt áp bao nhiêu?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/b76ca1e2-2085-572c-a1b9-09e95b3601d4)"
+  },
+  "Claude:c1742dc9-21fd-5fbf-8fa8-ec274fa49873": {
+   "service": "Claude",
+   "title": "Barre chords without pain",
+   "started": "2026-10-09T14:20:00Z",
+   "messages": 4,
+   "months": {
+    "2026-10": 4
+   },
+   "topics": [
+    "Music"
+   ],
+   "short": "**You:** My hand hurts after five minutes of F major. What am I doing wrong?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/c1742dc9-21fd-5fbf-8fa8-ec274fa49873)"
+  },
+  "Claude:c2c433aa-e0c1-5ca3-bebb-814510452946": {
+   "service": "Claude",
+   "title": "Định luật Ohm",
+   "started": "2026-05-07T13:15:00Z",
+   "messages": 2,
+   "months": {
+    "2026-05": 2
+   },
+   "short": "**You:** Điện trở 220 ohm ở 5 V thì dòng bao nhiêu?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/c2c433aa-e0c1-5ca3-bebb-814510452946)"
+  },
+  "Claude:d479f0fa-cb0a-5b4d-82d5-f9c5b869c274": {
+   "service": "Claude",
+   "title": "Reading list for the winter break",
+   "started": "2026-01-19T13:00:00Z",
+   "messages": 2,
+   "months": {
+    "2026-01": 2
+   },
+   "short": "**You:** Suggest five short books about engineering for someone who reads slowly.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/d479f0fa-cb0a-5b4d-82d5-f9c5b869c274)"
+  },
+  "Claude:ddee480b-a510-52b2-b851-3e0b20563cf0": {
+   "service": "Claude",
+   "title": "Gói bánh chưng cho 10 người",
+   "started": "2026-02-11T02:30:00Z",
+   "messages": 3,
+   "months": {
+    "2026-02": 3
+   },
+   "short": "**You:** Tính giúp mình lượng gạo, đậu và thịt để gói 12 cái bánh chưng.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n[Original](https://claude.ai/chat/ddee480b-a510-52b2-b851-3e0b20563cf0)"
+  },
+  "Claude:dfc5b9c7-827d-508c-a1c8-41349d63ebe1": {
+   "service": "Claude",
+   "title": "Study plan for control theory",
+   "started": "2026-06-15T00:45:00Z",
+   "messages": 6,
+   "months": {
+    "2026-06": 6
+   },
+   "topics": [
+    "Study"
+   ],
+   "short": "**You:** Make a ten day plan for my control theory exam with old papers.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n**You:** Thanks, and the next step?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/dfc5b9c7-827d-508c-a1c8-41349d63ebe1)"
+  },
+  "Claude:e516dae7-ddc7-5490-8915-45d4eba8bbd8": {
+   "service": "Claude",
+   "title": "Đổi đơn vị áp suất",
+   "started": "2026-07-04T06:35:00Z",
+   "messages": 2,
+   "months": {
+    "2026-07": 2
+   },
+   "short": "**You:** 1 bar bằng bao nhiêu kPa?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/e516dae7-ddc7-5490-8915-45d4eba8bbd8)"
+  },
+  "Claude:f81fe7ab-4b49-5275-bd50-deb0e2c1761c": {
+   "service": "Claude",
+   "title": "Đổi đơn vị áp suất",
+   "started": "2026-01-25T13:05:00Z",
+   "messages": 2,
+   "months": {
+    "2026-01": 2
+   },
+   "short": "**You:** 1 bar bằng bao nhiêu kPa?\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/f81fe7ab-4b49-5275-bd50-deb0e2c1761c)"
+  },
+  "Claude:fabc207b-c0cf-5378-ae4b-7ecd330d01f7": {
+   "service": "Claude",
+   "title": "A better word for good",
+   "started": "2026-06-25T07:10:00Z",
+   "messages": 2,
+   "months": {
+    "2026-06": 2
+   },
+   "short": "**You:** I use good too often in essays.\n\n**Claude:** (a made-up answer) Start small, change one thing at a time, and write the result down.\n\n[Original](https://claude.ai/chat/fabc207b-c0cf-5378-ae4b-7ecd330d01f7)"
+  }
+ },
+ "lists": {
+  "home:": "Life archive home.md",
+  "month:2026-01": "Months/Archive 2026-01.md",
+  "month:2026-02": "Months/Archive 2026-02.md",
+  "month:2026-03": "Months/Archive 2026-03.md",
+  "month:2026-04": "Months/Archive 2026-04.md",
+  "month:2026-05": "Months/Archive 2026-05.md",
+  "month:2026-06": "Months/Archive 2026-06.md",
+  "month:2026-07": "Months/Archive 2026-07.md",
+  "month:2026-08": "Months/Archive 2026-08.md",
+  "month:2026-09": "Months/Archive 2026-09.md",
+  "month:2026-10": "Months/Archive 2026-10.md",
+  "month:2026-11": "Months/Archive 2026-11.md",
+  "month:2026-12": "Months/Archive 2026-12.md",
+  "part:Messenger:1234567890:2026-03": "Private/Messages/Lan Ví Dụ/2026-03 Lan Ví Dụ.md",
+  "part:Messenger:1234567890:2026-05": "Private/Messages/Lan Ví Dụ/2026-05 Lan Ví Dụ.md",
+  "phome:": "Private/Private home.md",
+  "photos:2026-01": "Private/Photos/Photos 2026-01.md",
+  "photos:2026-02": "Private/Photos/Photos 2026-02.md",
+  "photos:2026-03": "Private/Photos/Photos 2026-03.md",
+  "photos:2026-04": "Private/Photos/Photos 2026-04.md",
+  "photos:2026-05": "Private/Photos/Photos 2026-05.md",
+  "photos:2026-06": "Private/Photos/Photos 2026-06.md",
+  "photos:2026-07": "Private/Photos/Photos 2026-07.md",
+  "photos:2026-08": "Private/Photos/Photos 2026-08.md",
+  "photos:2026-09": "Private/Photos/Photos 2026-09.md",
+  "photos:2026-10": "Private/Photos/Photos 2026-10.md",
+  "photos:2026-11": "Private/Photos/Photos 2026-11.md",
+  "photos:2026-12": "Private/Photos/Photos 2026-12.md",
+  "pmonth:2026-01": "Private/Months/Private 2026-01.md",
+  "pmonth:2026-02": "Private/Months/Private 2026-02.md",
+  "pmonth:2026-03": "Private/Months/Private 2026-03.md",
+  "pmonth:2026-04": "Private/Months/Private 2026-04.md",
+  "pmonth:2026-05": "Private/Months/Private 2026-05.md",
+  "pmonth:2026-06": "Private/Months/Private 2026-06.md",
+  "pmonth:2026-07": "Private/Months/Private 2026-07.md",
+  "pmonth:2026-08": "Private/Months/Private 2026-08.md",
+  "pmonth:2026-09": "Private/Months/Private 2026-09.md",
+  "pmonth:2026-10": "Private/Months/Private 2026-10.md",
+  "pmonth:2026-11": "Private/Months/Private 2026-11.md",
+  "pmonth:2026-12": "Private/Months/Private 2026-12.md",
+  "talk:Facebook:posts": "Private/Facebook posts.md",
+  "talk:Messenger:1234567890": "Private/People/Lan Ví Dụ.md",
+  "talk:Messenger:7000000000001": "Private/Groups/Nhóm đồ án robot.md",
+  "topic:automation": "Topics/Archive topic Automation.md",
+  "topic:electronics": "Topics/Archive topic Electronics.md",
+  "topic:english": "Topics/Archive topic English.md",
+  "topic:music": "Topics/Archive topic Music.md",
+  "topic:programming": "Topics/Archive topic Programming.md",
+  "topic:study": "Topics/Archive topic Study.md"
+ },
+ "talks": {
+  "Facebook:posts": {
+   "service": "Facebook",
+   "name": "Facebook posts",
+   "parts": {
+    "2026-01": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-01-01T01:00:00Z",
+     "last": "2026-01-01T01:00:00Z",
+     "days": {
+      "2026-01-01": 1
+     },
+     "short": "#### 2026-01-01\n\n08:00 **You:** Năm mới, sổ mới. Năm nay sẽ làm xong một thứ trước khi bắt đầu thứ tiếp theo."
+    },
+    "2026-02": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-02-16T14:30:00Z",
+     "last": "2026-02-16T14:30:00Z",
+     "days": {
+      "2026-02-16": 1
+     },
+     "short": "#### 2026-02-16\n\n21:30 **You:** Nồi bánh chưng đầu tiên tự canh. Thức đến 3 giờ sáng, bánh hơi mặn nhưng không ai chê."
+    },
+    "2026-04": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-04-26T11:20:00Z",
+     "last": "2026-04-26T11:20:00Z",
+     "days": {
+      "2026-04-26": 1
+     },
+     "short": "#### 2026-04-26\n\n18:20 **You:** 17 km quanh hồ, gió ngược cả đi lẫn về."
+    },
+    "2026-06": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-06-20T10:00:00Z",
+     "last": "2026-06-20T10:00:00Z",
+     "days": {
+      "2026-06-20": 1
+     },
+     "short": "#### 2026-06-20\n\n17:00 **You:** Thi xong! Hai tuần tới chỉ có mỏ hàn và cây đàn."
+    },
+    "2026-07": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-07-30T13:10:00Z",
+     "last": "2026-07-30T13:10:00Z",
+     "days": {
+      "2026-07-30": 1
+     },
+     "short": "#### 2026-07-30\n\n20:10 **You:** Ba ngày không có mạng, và không nhớ mạng một chút nào."
+    },
+    "2026-09": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-09-05T01:00:00Z",
+     "last": "2026-09-05T01:00:00Z",
+     "days": {
+      "2026-09-05": 1
+     },
+     "short": "#### 2026-09-05\n\n08:00 **You:** Học kỳ mới. Mục tiêu: học đều mỗi ngày, không để đến tuần cuối."
+    },
+    "2026-11": {
+     "count": 1,
+     "mine": 1,
+     "first": "2026-11-29T11:30:00Z",
+     "last": "2026-11-29T11:30:00Z",
+     "days": {
+      "2026-11-29": 1
+     },
+     "short": "#### 2026-11-29\n\n18:30 **You:** Robot của nhóm chạy hết đường đua rồi! 41 giây, không trượt lần nào."
+    }
+   }
+  },
+  "Messenger:1234567890": {
+   "service": "Messenger",
+   "name": "Lan Ví Dụ",
+   "ids": [
+    "1234567890"
+   ],
+   "people": [
+    "Lan Ví Dụ"
+   ],
+   "parts": {
+    "2026-01": {
+     "count": 29,
+     "mine": 14,
+     "first": "2026-01-05T12:00:00Z",
+     "last": "2026-01-29T12:04:00Z",
+     "days": {
+      "2026-01-05": 6,
+      "2026-01-09": 6,
+      "2026-01-13": 5,
+      "2026-01-17": 2,
+      "2026-01-21": 6,
+      "2026-01-25": 2,
+      "2026-01-29": 2
+     },
+     "short": "#### 2026-01-05\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:15 **You:** Có, 8 giờ nhé.\n\n#### 2026-01-09\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:16 **You:** Có, 8 giờ nhé.\n\n#### 2026-01-13\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-01-17\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-01-21\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:17 **You:** Có, 8 giờ nhé.\n\n#### 2026-01-25\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n#### 2026-01-29\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé."
+    },
+    "2026-02": {
+     "count": 32,
+     "mine": 16,
+     "first": "2026-02-02T12:01:00Z",
+     "last": "2026-02-26T12:10:00Z",
+     "days": {
+      "2026-02-02": 4,
+      "2026-02-06": 4,
+      "2026-02-10": 4,
+      "2026-02-14": 6,
+      "2026-02-18": 4,
+      "2026-02-22": 6,
+      "2026-02-26": 4
+     },
+     "short": "#### 2026-02-02\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n#### 2026-02-06\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n#### 2026-02-10\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-02-14\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:16 **You:** Có, 8 giờ nhé.\n\n#### 2026-02-18\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n#### 2026-02-22\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:17 **You:** Có, 8 giờ nhé.\n\n#### 2026-02-26\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi."
+    },
+    "2026-03": {
+     "count": 41,
+     "mine": 18,
+     "first": "2026-03-02T12:00:00Z",
+     "last": "2026-03-30T12:12:00Z",
+     "days": {
+      "2026-03-02": 5,
+      "2026-03-06": 6,
+      "2026-03-10": 6,
+      "2026-03-14": 6,
+      "2026-03-18": 3,
+      "2026-03-22": 5,
+      "2026-03-26": 5,
+      "2026-03-30": 5
+     }
+    },
+    "2026-04": {
+     "count": 27,
+     "mine": 13,
+     "first": "2026-04-03T12:01:00Z",
+     "last": "2026-04-27T12:13:00Z",
+     "days": {
+      "2026-04-03": 4,
+      "2026-04-07": 2,
+      "2026-04-11": 2,
+      "2026-04-15": 4,
+      "2026-04-19": 4,
+      "2026-04-23": 6,
+      "2026-04-27": 5
+     },
+     "short": "#### 2026-04-03\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n#### 2026-04-07\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-04-11\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-04-15\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n#### 2026-04-19\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n#### 2026-04-23\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:16 **You:** Có, 8 giờ nhé.\n\n#### 2026-04-27\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:13 **Lan Ví Dụ:** Tối nay tập đàn không?"
+    },
+    "2026-05": {
+     "count": 36,
+     "mine": 16,
+     "first": "2026-05-01T12:01:00Z",
+     "last": "2026-05-29T12:16:00Z",
+     "days": {
+      "2026-05-01": 5,
+      "2026-05-05": 5,
+      "2026-05-09": 5,
+      "2026-05-13": 2,
+      "2026-05-17": 2,
+      "2026-05-21": 6,
+      "2026-05-25": 5,
+      "2026-05-29": 6
+     }
+    },
+    "2026-06": {
+     "count": 31,
+     "mine": 14,
+     "first": "2026-06-02T12:00:00Z",
+     "last": "2026-06-30T12:03:00Z",
+     "days": {
+      "2026-06-02": 3,
+      "2026-06-06": 3,
+      "2026-06-10": 6,
+      "2026-06-14": 2,
+      "2026-06-18": 5,
+      "2026-06-22": 6,
+      "2026-06-26": 4,
+      "2026-06-30": 2
+     },
+     "short": "#### 2026-06-02\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-06-06\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-06-10\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:15 **You:** Có, 8 giờ nhé.\n\n#### 2026-06-14\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-06-18\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-06-22\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:17 **You:** Có, 8 giờ nhé.\n\n#### 2026-06-26\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-06-30\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé."
+    },
+    "2026-07": {
+     "count": 31,
+     "mine": 14,
+     "first": "2026-07-04T12:01:00Z",
+     "last": "2026-07-29T14:10:00Z",
+     "days": {
+      "2026-07-04": 3,
+      "2026-07-06": 1,
+      "2026-07-08": 5,
+      "2026-07-12": 2,
+      "2026-07-16": 4,
+      "2026-07-20": 4,
+      "2026-07-24": 5,
+      "2026-07-28": 6,
+      "2026-07-29": 1
+     },
+     "short": "#### 2026-07-04\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-07-06\n\n09:00 **You:** photo 480000002\\_n.jpg\n\n![[2026-07-06 090000 480000002_n.jpg|300]]\n\n#### 2026-07-08\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-07-12\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n#### 2026-07-16\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-07-20\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n#### 2026-07-24\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-07-28\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:17 **You:** Có, 8 giờ nhé.\n\n#### 2026-07-29\n\n21:10 **Lan Ví Dụ:** photo 480000001\\_n.jpg\n\n![[2026-07-29 211000 480000001_n.jpg|300]]"
+    },
+    "2026-08": {
+     "count": 24,
+     "mine": 10,
+     "first": "2026-08-01T12:01:00Z",
+     "last": "2026-08-29T12:08:00Z",
+     "days": {
+      "2026-08-01": 3,
+      "2026-08-05": 2,
+      "2026-08-09": 5,
+      "2026-08-13": 2,
+      "2026-08-17": 3,
+      "2026-08-21": 2,
+      "2026-08-25": 4,
+      "2026-08-29": 3
+     },
+     "short": "#### 2026-08-01\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-08-05\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n#### 2026-08-09\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-08-13\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-08-17\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-08-21\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n#### 2026-08-25\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-08-29\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá."
+    },
+    "2026-09": {
+     "count": 31,
+     "mine": 14,
+     "first": "2026-09-02T12:02:00Z",
+     "last": "2026-09-30T12:09:00Z",
+     "days": {
+      "2026-09-02": 3,
+      "2026-09-06": 3,
+      "2026-09-10": 3,
+      "2026-09-14": 4,
+      "2026-09-18": 6,
+      "2026-09-22": 2,
+      "2026-09-26": 6,
+      "2026-09-30": 4
+     },
+     "short": "#### 2026-09-02\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-09-06\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-09-10\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-09-14\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n#### 2026-09-18\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:16 **You:** Có, 8 giờ nhé.\n\n#### 2026-09-22\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-09-26\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:17 **You:** Có, 8 giờ nhé.\n\n#### 2026-09-30\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi."
+    },
+    "2026-10": {
+     "count": 30,
+     "mine": 14,
+     "first": "2026-10-04T12:02:00Z",
+     "last": "2026-10-28T12:15:00Z",
+     "days": {
+      "2026-10-04": 3,
+      "2026-10-08": 5,
+      "2026-10-12": 2,
+      "2026-10-16": 6,
+      "2026-10-20": 6,
+      "2026-10-24": 2,
+      "2026-10-28": 6
+     },
+     "short": "#### 2026-10-04\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-10-08\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:09 **You:** Tập chậm lại thôi.\n\n19:13 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-10-12\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n#### 2026-10-16\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:15 **You:** Có, 8 giờ nhé.\n\n#### 2026-10-20\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:16 **You:** Có, 8 giờ nhé.\n\n#### 2026-10-24\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n#### 2026-10-28\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:12 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:15 **You:** Có, 8 giờ nhé."
+    },
+    "2026-11": {
+     "count": 26,
+     "mine": 11,
+     "first": "2026-11-01T12:00:00Z",
+     "last": "2026-11-29T12:03:00Z",
+     "days": {
+      "2026-11-01": 3,
+      "2026-11-05": 5,
+      "2026-11-09": 3,
+      "2026-11-13": 3,
+      "2026-11-17": 4,
+      "2026-11-21": 4,
+      "2026-11-25": 2,
+      "2026-11-29": 2
+     },
+     "short": "#### 2026-11-01\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-11-05\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:10 **You:** Tập chậm lại thôi.\n\n19:13 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n#### 2026-11-09\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-11-13\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:06 **Lan Ví Dụ:** Bài mới khó quá.\n\n#### 2026-11-17\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:05 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-11-21\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-11-25\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n#### 2026-11-29\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé."
+    },
+    "2026-12": {
+     "count": 15,
+     "mine": 7,
+     "first": "2026-12-03T12:02:00Z",
+     "last": "2026-12-19T12:14:00Z",
+     "days": {
+      "2026-12-03": 4,
+      "2026-12-07": 2,
+      "2026-12-11": 2,
+      "2026-12-15": 2,
+      "2026-12-19": 5
+     },
+     "short": "#### 2026-12-03\n\n19:02 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n19:07 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n#### 2026-12-07\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n#### 2026-12-11\n\n19:00 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:04 **You:** Có, 8 giờ nhé.\n\n#### 2026-12-15\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n#### 2026-12-19\n\n19:01 **Lan Ví Dụ:** Tối nay tập đàn không?\n\n19:03 **You:** Có, 8 giờ nhé.\n\n19:08 **Lan Ví Dụ:** Bài mới khó quá.\n\n19:11 **You:** Tập chậm lại thôi.\n\n19:14 **Lan Ví Dụ:** Tối nay tập đàn không?"
+    }
+   }
+  },
+  "Messenger:7000000000001": {
+   "service": "Messenger",
+   "name": "Nhóm đồ án robot",
+   "ids": [
+    "7000000000001"
+   ],
+   "people": [
+    "Minh Mẫu",
+    "Thu Mẫu"
+   ],
+   "group": true,
+   "parts": {
+    "2026-03": {
+     "count": 20,
+     "mine": 6,
+     "first": "2026-03-02T12:00:00Z",
+     "last": "2026-03-29T12:09:00Z",
+     "days": {
+      "2026-03-02": 4,
+      "2026-03-11": 6,
+      "2026-03-20": 6,
+      "2026-03-29": 4
+     },
+     "short": "#### 2026-03-02\n\n19:00 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:03 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:06 **You:** Mình đã thay bánh xe.\n\n19:10 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n#### 2026-03-11\n\n19:00 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:03 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:08 **You:** Chạy thử được 3 vòng rồi.\n\n19:10 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:14 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:16 **You:** Mình đã thay bánh xe.\n\n#### 2026-03-20\n\n19:02 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:05 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:07 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:10 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:13 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:15 **You:** Chạy thử được 3 vòng rồi.\n\n#### 2026-03-29\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:03 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:07 **You:** 9 giờ ở thư viện.\n\n19:09 **Minh Mẫu:** Mình đã thay bánh xe."
+    },
+    "2026-04": {
+     "count": 14,
+     "mine": 4,
+     "first": "2026-04-07T12:02:00Z",
+     "last": "2026-04-25T12:12:00Z",
+     "days": {
+      "2026-04-07": 3,
+      "2026-04-16": 6,
+      "2026-04-25": 5
+     },
+     "short": "#### 2026-04-07\n\n19:02 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:03 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:06 **You:** Mình đã thay bánh xe.\n\n#### 2026-04-16\n\n19:00 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:03 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:06 **You:** Chạy thử được 3 vòng rồi.\n\n19:11 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:13 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:16 **You:** Mình đã thay bánh xe.\n\n#### 2026-04-25\n\n19:02 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:05 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:08 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:10 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:12 **Thu Mẫu:** Mình đã thay bánh xe."
+    },
+    "2026-05": {
+     "count": 17,
+     "mine": 4,
+     "first": "2026-05-04T12:00:00Z",
+     "last": "2026-05-31T12:05:00Z",
+     "days": {
+      "2026-05-04": 5,
+      "2026-05-13": 4,
+      "2026-05-22": 6,
+      "2026-05-31": 2
+     },
+     "short": "#### 2026-05-04\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:04 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:06 **You:** 9 giờ ở thư viện.\n\n19:10 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:13 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n#### 2026-05-13\n\n19:01 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:03 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:07 **You:** Mình đã thay bánh xe.\n\n19:10 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n#### 2026-05-22\n\n19:02 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:04 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:06 **You:** Chạy thử được 3 vòng rồi.\n\n19:09 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:13 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:15 **You:** Mình đã thay bánh xe.\n\n#### 2026-05-31\n\n19:01 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:05 **Thu Mẫu:** Chạy thử được 3 vòng rồi."
+    },
+    "2026-06": {
+     "count": 15,
+     "mine": 5,
+     "first": "2026-06-09T12:00:00Z",
+     "last": "2026-06-27T12:17:00Z",
+     "days": {
+      "2026-06-09": 6,
+      "2026-06-18": 3,
+      "2026-06-27": 6
+     },
+     "short": "#### 2026-06-09\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:05 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:06 **You:** 9 giờ ở thư viện.\n\n19:09 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:13 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:16 **You:** Mai họp nhóm lúc mấy giờ?\n\n#### 2026-06-18\n\n19:00 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:05 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:06 **You:** Mình đã thay bánh xe.\n\n#### 2026-06-27\n\n19:02 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:04 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:07 **You:** Chạy thử được 3 vòng rồi.\n\n19:10 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:14 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:17 **You:** Mình đã thay bánh xe."
+    },
+    "2026-07": {
+     "count": 14,
+     "mine": 4,
+     "first": "2026-07-06T12:01:00Z",
+     "last": "2026-07-24T12:15:00Z",
+     "days": {
+      "2026-07-06": 5,
+      "2026-07-15": 3,
+      "2026-07-24": 6
+     },
+     "short": "#### 2026-07-06\n\n19:01 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:05 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:08 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:09 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:13 **Thu Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-07-15\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:03 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:08 **You:** 9 giờ ở thư viện.\n\n#### 2026-07-24\n\n19:02 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:05 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:06 **You:** Mình đã thay bánh xe.\n\n19:11 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:14 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:15 **You:** 9 giờ ở thư viện."
+    },
+    "2026-08": {
+     "count": 11,
+     "mine": 2,
+     "first": "2026-08-02T12:00:00Z",
+     "last": "2026-08-29T12:06:00Z",
+     "days": {
+      "2026-08-02": 2,
+      "2026-08-11": 2,
+      "2026-08-20": 4,
+      "2026-08-29": 3
+     },
+     "short": "#### 2026-08-02\n\n19:00 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:05 **Thu Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-08-11\n\n19:00 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:04 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n#### 2026-08-20\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:05 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:06 **You:** 9 giờ ở thư viện.\n\n19:09 **Minh Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-08-29\n\n19:00 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:05 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:06 **You:** Mình đã thay bánh xe."
+    },
+    "2026-09": {
+     "count": 14,
+     "mine": 4,
+     "first": "2026-09-07T12:02:00Z",
+     "last": "2026-09-25T12:07:00Z",
+     "days": {
+      "2026-09-07": 5,
+      "2026-09-16": 6,
+      "2026-09-25": 3
+     },
+     "short": "#### 2026-09-07\n\n19:02 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:04 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:08 **You:** Chạy thử được 3 vòng rồi.\n\n19:09 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:14 **Thu Mẫu:** 9 giờ ở thư viện.\n\n#### 2026-09-16\n\n19:00 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:04 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:06 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:11 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:13 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:17 **You:** Chạy thử được 3 vòng rồi.\n\n#### 2026-09-25\n\n19:01 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:05 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:07 **You:** 9 giờ ở thư viện."
+    },
+    "2026-10": {
+     "count": 13,
+     "mine": 2,
+     "first": "2026-10-04T12:01:00Z",
+     "last": "2026-10-31T12:11:00Z",
+     "days": {
+      "2026-10-04": 2,
+      "2026-10-13": 2,
+      "2026-10-22": 5,
+      "2026-10-31": 4
+     },
+     "short": "#### 2026-10-04\n\n19:01 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:03 **Thu Mẫu:** 9 giờ ở thư viện.\n\n#### 2026-10-13\n\n19:02 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:03 **Thu Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-10-22\n\n19:02 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:04 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:07 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:09 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:12 **Thu Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-10-31\n\n19:02 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:03 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:07 **You:** 9 giờ ở thư viện.\n\n19:11 **Minh Mẫu:** Mình đã thay bánh xe."
+    },
+    "2026-11": {
+     "count": 14,
+     "mine": 3,
+     "first": "2026-11-09T12:00:00Z",
+     "last": "2026-11-29T02:15:00Z",
+     "days": {
+      "2026-11-09": 4,
+      "2026-11-18": 3,
+      "2026-11-27": 5,
+      "2026-11-28": 1,
+      "2026-11-29": 1
+     },
+     "short": "#### 2026-11-09\n\n19:00 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:05 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:07 **You:** Mình đã thay bánh xe.\n\n19:09 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n#### 2026-11-18\n\n19:01 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:05 **Thu Mẫu:** Mình đã thay bánh xe.\n\n19:07 **You:** Chạy thử được 3 vòng rồi.\n\n#### 2026-11-27\n\n19:00 **Minh Mẫu:** Mình đã thay bánh xe.\n\n19:05 **Thu Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:06 **You:** Mai họp nhóm lúc mấy giờ?\n\n19:09 **Minh Mẫu:** 9 giờ ở thư viện.\n\n19:13 **Thu Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-11-28\n\n16:20 **Minh Mẫu:** photo 480000003\\_n.jpg\n\n![[2026-11-28 162000 480000003_n.jpg|300]]\n\n#### 2026-11-29\n\n09:15 **Thu Mẫu:** photo 480000004\\_n.jpg\n\n![[2026-11-29 091500 480000004_n.jpg|300]]"
+    },
+    "2026-12": {
+     "count": 9,
+     "mine": 2,
+     "first": "2026-12-06T12:00:00Z",
+     "last": "2026-12-15T12:13:00Z",
+     "days": {
+      "2026-12-06": 4,
+      "2026-12-15": 5
+     },
+     "short": "#### 2026-12-06\n\n19:00 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:03 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:08 **You:** 9 giờ ở thư viện.\n\n19:11 **Minh Mẫu:** Mình đã thay bánh xe.\n\n#### 2026-12-15\n\n19:01 **Minh Mẫu:** Mai họp nhóm lúc mấy giờ?\n\n19:03 **Thu Mẫu:** 9 giờ ở thư viện.\n\n19:07 **You:** Mình đã thay bánh xe.\n\n19:09 **Minh Mẫu:** Chạy thử được 3 vòng rồi.\n\n19:13 **Thu Mẫu:** Mai họp nhóm lúc mấy giờ?"
+    }
+   }
+  }
+ },
+ "photos": {
+  "2026-01": [
+   {
+    "id": "51bbc2c34108e4ea",
+    "name": "IMG_20260104_101208.jpg",
+    "time": "2026-01-04 10:12:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260104_101208.jpg",
+    "copy": "2026-01-04 101208 IMG_20260104_101208.jpg"
+   },
+   {
+    "id": "3faa8b45fd3a501b",
+    "name": "IMG_20260124_194008.jpg",
+    "time": "2026-01-24 19:40:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260124_194008.jpg",
+    "copy": "2026-01-24 194008 IMG_20260124_194008.jpg"
+   }
+  ],
+  "2026-02": [
+   {
+    "id": "47f339a412648767",
+    "name": "IMG_20260202_081508.jpg",
+    "time": "2026-02-02 08:15:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260202_081508.jpg",
+    "copy": "2026-02-02 081508 IMG_20260202_081508.jpg"
+   },
+   {
+    "id": "8fdf305815028098",
+    "name": "IMG_20260215_223108.jpg",
+    "time": "2026-02-15 22:31:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260215_223108.jpg",
+    "copy": "2026-02-15 223108 IMG_20260215_223108.jpg"
+   }
+  ],
+  "2026-03": [
+   {
+    "id": "48f6c3c1ed90c491",
+    "name": "IMG_20260305_230208.jpg",
+    "time": "2026-03-05 23:02:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260305_230208.jpg",
+    "copy": "2026-03-05 230208 IMG_20260305_230208.jpg"
+   },
+   {
+    "id": "45f9b68ee95eb44d",
+    "name": "IMG_20260322_092008.jpg",
+    "time": "2026-03-22 09:20:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260322_092008.jpg",
+    "copy": "2026-03-22 092008 IMG_20260322_092008.jpg"
+   }
+  ],
+  "2026-04": [
+   {
+    "id": "36dbf1ca40df5432",
+    "name": "IMG_20260426_070508.jpg",
+    "time": "2026-04-26 07:05:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260426_070508.jpg",
+    "copy": "2026-04-26 070508 IMG_20260426_070508.jpg"
+   },
+   {
+    "id": "0e4200508e527b9c",
+    "name": "IMG_20260426_074808.jpg",
+    "time": "2026-04-26 07:48:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260426_074808.jpg",
+    "copy": "2026-04-26 074808 IMG_20260426_074808.jpg"
+   }
+  ],
+  "2026-05": [
+   {
+    "id": "c9b5b30857bdd480",
+    "name": "IMG_20260509_173308.jpg",
+    "time": "2026-05-09 17:33:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260509_173308.jpg",
+    "copy": "2026-05-09 173308 IMG_20260509_173308.jpg"
+   },
+   {
+    "id": "db9bf411e671b23a",
+    "name": "IMG_20260511_001208.jpg",
+    "time": "2026-05-11 00:12:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260511_001208.jpg",
+    "copy": "2026-05-11 001208 IMG_20260511_001208.jpg"
+   }
+  ],
+  "2026-06": [
+   {
+    "id": "e1482364b061987a",
+    "name": "IMG_20260613_065008.jpg",
+    "time": "2026-06-13 06:50:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260613_065008.jpg",
+    "copy": "2026-06-13 065008 IMG_20260613_065008.jpg"
+   }
+  ],
+  "2026-07": [
+   {
+    "id": "bf1f633217387387",
+    "name": "IMG_20260705_054108.jpg",
+    "time": "2026-07-05 05:41:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260705_054108.jpg",
+    "copy": "2026-07-05 054108 IMG_20260705_054108.jpg"
+   },
+   {
+    "id": "007484191d411563",
+    "name": "480000002_n.jpg",
+    "time": "2026-07-06 09:00:00",
+    "path": "/tmp/tmp1d_ietv6/data/Put exports here/facebook export.zip",
+    "in": "your_facebook_activity/messages/inbox/lanvidu_1234567890/photos/480000002_n.jpg",
+    "how": "sent",
+    "talk": "Messenger:1234567890",
+    "copy": "2026-07-06 090000 480000002_n.jpg"
+   },
+   {
+    "id": "9cd44dccd814ec46",
+    "name": "IMG_20260728_052208.jpg",
+    "time": "2026-07-28 05:22:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260728_052208.jpg",
+    "copy": "2026-07-28 052208 IMG_20260728_052208.jpg"
+   },
+   {
+    "id": "85e41bcf9b1ef0a3",
+    "name": "IMG_20260728_164708.jpg",
+    "time": "2026-07-28 16:47:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260728_164708.jpg",
+    "copy": "2026-07-28 164708 IMG_20260728_164708.jpg"
+   },
+   {
+    "id": "e9c268d4ba5cd2b0",
+    "name": "IMG_20260729_053508.jpg",
+    "time": "2026-07-29 05:35:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260729_053508.jpg",
+    "copy": "2026-07-29 053508 IMG_20260729_053508.jpg"
+   },
+   {
+    "id": "f03444fe9dbdbade",
+    "name": "IMG_20260729_100208.jpg",
+    "time": "2026-07-29 10:02:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260729_100208.jpg",
+    "copy": "2026-07-29 100208 IMG_20260729_100208.jpg"
+   },
+   {
+    "id": "63cbdd58bf3c7360",
+    "name": "480000001_n.jpg",
+    "time": "2026-07-29 21:10:00",
+    "path": "/tmp/tmp1d_ietv6/data/Put exports here/facebook export.zip",
+    "in": "your_facebook_activity/messages/inbox/lanvidu_1234567890/photos/480000001_n.jpg",
+    "how": "sent",
+    "talk": "Messenger:1234567890",
+    "copy": "2026-07-29 211000 480000001_n.jpg"
+   },
+   {
+    "id": "91a32068abf4ce72",
+    "name": "IMG_20260730_175508.jpg",
+    "time": "2026-07-30 17:55:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260730_175508.jpg",
+    "copy": "2026-07-30 175508 IMG_20260730_175508.jpg"
+   }
+  ],
+  "2026-08": [
+   {
+    "id": "c811c00b597b7dd5",
+    "name": "IMG_20260809_211408.jpg",
+    "time": "2026-08-09 21:14:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260809_211408.jpg",
+    "copy": "2026-08-09 211408 IMG_20260809_211408.jpg"
+   },
+   {
+    "id": "cf371d762b3ac0c6",
+    "name": "IMG_20260830_202008.jpg",
+    "time": "2026-08-30 20:20:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260830_202008.jpg",
+    "copy": "2026-08-30 202008 IMG_20260830_202008.jpg"
+   }
+  ],
+  "2026-09": [
+   {
+    "id": "69220ab70eb6b478",
+    "name": "IMG_20260916_214008.jpg",
+    "time": "2026-09-16 21:40:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20260916_214008.jpg",
+    "copy": "2026-09-16 214008 IMG_20260916_214008.jpg"
+   }
+  ],
+  "2026-10": [
+   {
+    "id": "c4f17de3feef128a",
+    "name": "IMG_20261011_190308.jpg",
+    "time": "2026-10-11 19:03:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261011_190308.jpg",
+    "copy": "2026-10-11 190308 IMG_20261011_190308.jpg"
+   },
+   {
+    "id": "96fc03132964f115",
+    "name": "IMG_20261012_213008.jpg",
+    "time": "2026-10-12 21:30:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261012_213008.jpg",
+    "copy": "2026-10-12 213008 IMG_20261012_213008.jpg"
+   },
+   {
+    "id": "12e14345c369fd59",
+    "name": "IMG_20261031_152608.jpg",
+    "time": "2026-10-31 15:26:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261031_152608.jpg",
+    "copy": "2026-10-31 152608 IMG_20261031_152608.jpg"
+   }
+  ],
+  "2026-11": [
+   {
+    "id": "2483ff8133d5cb75",
+    "name": "IMG_20261114_181208.jpg",
+    "time": "2026-11-14 18:12:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261114_181208.jpg",
+    "copy": "2026-11-14 181208 IMG_20261114_181208.jpg"
+   },
+   {
+    "id": "913d943d880867e8",
+    "name": "IMG_20261128_140508.jpg",
+    "time": "2026-11-28 14:05:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261128_140508.jpg",
+    "copy": "2026-11-28 140508 IMG_20261128_140508.jpg"
+   },
+   {
+    "id": "aa1b555f76c38085",
+    "name": "480000003_n.jpg",
+    "time": "2026-11-28 16:20:00",
+    "path": "/tmp/tmp1d_ietv6/data/Put exports here/facebook export.zip",
+    "in": "your_facebook_activity/messages/inbox/nhomdoanrobot_7000000000001/photos/480000003_n.jpg",
+    "how": "sent",
+    "talk": "Messenger:7000000000001",
+    "copy": "2026-11-28 162000 480000003_n.jpg"
+   },
+   {
+    "id": "4c9093f0d15d484c",
+    "name": "480000004_n.jpg",
+    "time": "2026-11-29 09:15:00",
+    "path": "/tmp/tmp1d_ietv6/data/Put exports here/facebook export.zip",
+    "in": "your_facebook_activity/messages/inbox/nhomdoanrobot_7000000000001/photos/480000004_n.jpg",
+    "how": "sent",
+    "talk": "Messenger:7000000000001",
+    "copy": "2026-11-29 091500 480000004_n.jpg"
+   }
+  ],
+  "2026-12": [
+   {
+    "id": "790dc541642d8a72",
+    "name": "IMG_20261224_204408.jpg",
+    "time": "2026-12-24 20:44:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261224_204408.jpg",
+    "copy": "2026-12-24 204408 IMG_20261224_204408.jpg"
+   },
+   {
+    "id": "88ec0efa2115670e",
+    "name": "IMG_20261227_110008.jpg",
+    "time": "2026-12-27 11:00:08",
+    "path": "/tmp/tmp1d_ietv6/photos/IMG_20261227_110008.jpg",
+    "copy": "2026-12-27 110008 IMG_20261227_110008.jpg"
+   }
+  ]
+ }
+}
